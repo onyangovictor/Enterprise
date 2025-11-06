@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>form</title>
+  <link rel="stylesheet" href="css/form.css">
+  <link rel="icon" href="assets/form.png">
+  <style>
+    body{
+ background-image: url("assets/back.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+        }
+  </style>
+</head>
+<body>
+<form action="">
+  <legend>CREATE FOOD ORDERING FORM</legend>
+  <label for="fname">First Name:</label><br>
+  <input type="text" id="fname" placeholder="Enter first name e.g ojijo" required="required"><br>
+  <label for="sname">Surname:</label><br>
+  <input type="text" id="sname" placeholder="Enter sname .g victor" required="required"><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" placeholder="Enter email e.g iojijoemail.com" required="required"><br>
+  <label for="pwd">Password:</label><br>
+  <input type="password" id="pwd" placeholder="Type password"><br>
+  <label for="phone">Phone:</label><br>
+  <input type="tel" id="phone" placeholder="Type your number e.g 0721956607" required="required"><br>
+  <label for="dob">Enter date:</label><br>
+  <input type="date" id="dob" placeholder="Enter the date e.g 12/3/2025"><br><br>
+  <p>Choose programming languages</p>
+    <input type="checkbox" id="python" name="python">
+    <label for="python">Python</label><br><br>
+
+    <input type="checkbox" id="java" name="javascript">
+    <label for="java">Java script</label><br><br>
+
+    <input type="checkbox" id="php" name="php">
+    <label for="php">PHP</label><br><br>
+  <p>Choose your favourite football team :</p>
+
+    <input type="radio" id="arsenal" name="team">
+    <label for="arsenal">Arsenal</label> <br>
+
+ <input type="radio" id="chelsea" name="team">
+    <label for="Chelsea">Chelseaa</label> <br>
+
+
+     <input type="radio" id="manu" name="team">
+    <label for="manu">ManU</label> <br><br>
+
+    <label for="yos">Select year of study</label>
+
+  <select name="" id="yos">
+ <option value="" disabled="disabled">choose one</option>
+        <option value="year one">First year</option>
+        <option value="year two">Second year</option>
+        <option value="year three">Third year</option>
+        <option value="year four">Fourth year</option>
+  </select>
+  <br><br>
+    <label for="message">Describe yourself</label><br><br>
+    <textarea name="" id="message" cols="45" rows="5" placeholder="type here..."></textarea><br><br>
+
+  <button type="submit">Submit</button>
+
+</form>
+</body>
+</html>
